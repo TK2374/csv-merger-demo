@@ -1,0 +1,7 @@
+date,product,quantity,price,discount,source_file
+2026-02-03,Notebook,15,3.50,0.10,sales_feb.csv
+2026-02-14,Pen,25,0.80,0.00,sales_feb.csv
+2026-02-27,Lunchbox,6,9.99,0.05,sales_feb.csv
+2026-01-05,Notebook,10,3.50,,sales_jan.csv
+2026-01-12,Pen,40,0.80,,sales_jan.csv
+2026-01-20,Backpack,2,25.00,,sales_jan.csv
